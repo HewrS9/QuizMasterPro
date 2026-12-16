@@ -1,0 +1,84 @@
+Q: Review the following Python function:
+
+def calculate_total(items):
+    subtotal = sum(price for _, price in items)
+    return round(subtotal * 1.10, 2)
+
+What does calculate_total([("Book", 20.0), ("Pen", 5.0)]) return?
+TYPE: single
+CATEGORY: Python Basics
+DIFFICULTY: Easy
+A) 25.0
+B) 27.5
+C) 27.50
+D) TypeError
+ANSWER: B
+EXPLANATION:
+The sum of the item prices is 25.0. Multiplying by 1.10 gives 27.5, and round(27.5, 2) returns the float 27.5.
+{QB}
+
+Q: Which two HTTP status codes indicate that the client must take additional action or sent an invalid request?
+TYPE: multiple
+CATEGORY: Web & Networking
+DIFFICULTY: Medium
+A) 200 OK
+B) 301 Moved Permanently
+C) 400 Bad Request
+D) 500 Internal Server Error
+E) 201 Created
+ANSWER: B, C
+EXPLANATION:
+- 301 Moved Permanently is a 3xx redirection code requiring the client to follow the new Location URL.
+- 400 Bad Request is a 4xx client error indicating malformed request syntax.
+- 200 and 201 indicate success, while 500 indicates a server-side failure.
+{QB}
+
+Q: You are working on a feature branch and want to apply a single specific commit from another branch without merging the entire branch.
+
+Which Git command accomplishes this?
+TYPE: single
+CATEGORY: Git & Version Control
+DIFFICULTY: Easy
+A) git rebase
+B) git cherry-pick
+C) git reset --hard
+D) git stash pop
+ANSWER: B
+EXPLANATION:
+git cherry-pick <commit-hash> applies the changes introduced by that specific commit onto your current branch as a new commit.
+{QB}
+
+Q: Examine the following operation complexities on standard Python built-in data structures:
+
+Operation                         Data Structure
+--------------------------------  --------------
+Membership lookup (x in items)    set
+Append to right end               list
+Pop from left end (index 0)       list
+Key lookup (d[key])               dict
+
+Which two operations run in O(1) average time complexity?
+TYPE: multiple
+CATEGORY: Data Structures
+DIFFICULTY: Medium
+A) Membership lookup (x in items) on a set
+B) Pop from left end (index 0) on a list
+C) Key lookup (d[key]) on a dict
+D) Searching an unsorted list by value
+ANSWER: A, C
+EXPLANATION:
+Both Python sets and dicts are hash-table backed, providing O(1) average-case membership and key lookups. Popping index 0 from a Python list requires shifting all remaining elements left, which takes O(n) time.
+{QB}
+
+Q: In a Dockerfile, what is the primary difference between CMD and ENTRYPOINT?
+TYPE: single
+CATEGORY: Containers & Docker
+DIFFICULTY: Medium
+A) CMD runs during image build time, while ENTRYPOINT runs at container startup
+B) ENTRYPOINT defines the main executable, while CMD provides default arguments that can be overridden at runtime
+C) CMD can only run shell scripts, while ENTRYPOINT only runs compiled binaries
+D) ENTRYPOINT is ignored whenever a container is started with docker run
+ANSWER: B
+EXPLANATION:
+ENTRYPOINT configures the container to run as a specific executable, whereas CMD supplies default parameters to that executable (or a default command) that users can easily override via arguments passed to docker run.
+{QB}
